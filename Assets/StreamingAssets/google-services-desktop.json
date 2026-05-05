@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "437304503655",
+    "project_id": "arquitectura-serveless",
+    "storage_bucket": "arquitectura-serveless.firebasestorage.app",
+    "firebase_url": "https://arquitectura-serveless-default-rtdb.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437304503655:android:0f31c1c6606fd9ac8553c2",
+        "android_client_info": {
+          "package_name": "com.nicolas.serverless"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwjq2dpkkfHjgt7rDgPZMrPlbGAvSmxQY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
